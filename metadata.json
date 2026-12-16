@@ -1,0 +1,6 @@
+{
+  "name": "InsightForge",
+  "description": "AI-powered data analysis, smart chart dashboard studio, and formal A4 institutional reporting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif-display: "Fraunces", Georgia, serif;
+  --font-serif-body: "Source Serif 4", Georgia, serif;
+
+  --color-canvas: #fffaf5;
+  --color-emerald-primary: #065f46;
+  --color-emerald-hover: #047857;
+  --color-orange-accent: #f97316;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #fffaf5;
+    color: #0f172a;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.glass-surface {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid rgba(249, 115, 22, 0.14);
+  box-shadow:
+    0 14px 36px -16px rgba(249, 115, 22, 0.14),
+    0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.glass-surface-elevated {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(249, 115, 22, 0.2);
+  box-shadow:
+    0 22px 50px -18px rgba(249, 115, 22, 0.18),
+    0 4px 12px rgba(6, 95, 70, 0.06);
+}
+
+.bubble-panel-orange {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 247, 237, 0.92) 100%);
+  border: 1px solid rgba(249, 115, 22, 0.22);
+  box-shadow:
+    0 18px 42px -18px rgba(249, 115, 22, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.ambient-mesh {
+  background:
+    radial-gradient(62rem 44rem at 10% 6%, rgba(249, 115, 22, 0.13), transparent 58%),
+    radial-gradient(50rem 38rem at 88% 12%, rgba(251, 146, 60, 0.12), transparent 56%),
+    radial-gradient(48rem 40rem at 52% 94%, rgba(6, 95, 70, 0.08), transparent 62%),
+    #fffaf5;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-page {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

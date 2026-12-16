@@ -1,0 +1,13 @@
+FacilityID,Country,City,Sector,Latitude,Longitude,BudgetUSD,Beneficiaries,CompletionPct
+FAC-101,Pakistan,Lahore,Clean Water,31.5204,74.3587,420000,18500,88.5
+FAC-102,Pakistan,Karachi,Solar Grid,24.8607,67.0011,680000,32000,76.0
+FAC-103,Pakistan,Islamabad,Digital Health,33.6844,73.0479,390000,14200,94.2
+FAC-104,UAE,Dubai,Solar Grid,25.2048,55.2708,950000,41000,91.0
+FAC-105,UAE,Abu Dhabi,Transit Hub,24.4539,54.3773,1120000,53000,84.4
+FAC-106,United Kingdom,London,Transit Hub,51.5072,-0.1276,1450000,89000,79.5
+FAC-107,United Kingdom,Manchester,Digital Health,53.4808,-2.2426,510000,24500,92.1
+FAC-108,Germany,Berlin,Clean Water,52.52,13.405,610000,29800,87.0
+FAC-109,Germany,Munich,Solar Grid,48.1351,11.582,730000,35400,95.0
+FAC-110,Canada,Toronto,Transit Hub,43.6532,-79.3832,880000,46200,82.8
+FAC-111,Canada,Vancouver,Clean Water,49.2827,-123.1207,540000,22100,90.3
+FAC-112,Singapore,Singapore,Digital Health,1.3521,103.8198,1020000,61000,97.4

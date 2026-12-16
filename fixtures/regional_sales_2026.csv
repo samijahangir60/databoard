@@ -1,0 +1,15 @@
+OrderDate,Region,Category,SubCategory,Revenue,UnitsSold,ProfitMarginPct
+2026-01-05,North,Hardware,Servers,28400,14,24.5
+2026-01-14,North,Software,Analytics,19200,48,68.0
+2026-01-22,South,Hardware,Workstations,16500,11,21.2
+2026-02-04,East,Services,Consulting,14800,19,54.0
+2026-02-15,West,Software,Security,22100,52,71.5
+2026-02-26,North,Hardware,Servers,31900,16,26.1
+2026-03-08,South,Services,Training,9600,24,49.0
+2026-03-19,East,Hardware,Networking,21400,22,28.4
+2026-04-02,West,Software,Analytics,27800,64,72.0
+2026-04-17,North,Services,Consulting,18900,25,58.5
+2026-05-05,South,Hardware,Servers,35200,18,27.0
+2026-05-21,East,Software,Security,26400,59,69.8
+2026-06-09,West,Hardware,Workstations,19800,15,22.5
+2026-06-24,North,Software,Analytics,33400,76,74.2
